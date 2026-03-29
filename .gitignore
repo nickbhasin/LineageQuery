@@ -1,0 +1,20 @@
+# Environments
+venv/
+venv_query/
+env/
+.env
+
+# PyCharm specific
+.idea/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Databases
+*.db
+*.sqlite3
+
+# OS generated files
+.DS_Store
